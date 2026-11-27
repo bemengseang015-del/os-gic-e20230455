@@ -1,0 +1,32 @@
+
+=== BEFORE RENAME ===
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-hard.txt
+19544423 lrwxrwxrwx 1 gic-be-mengseang gic-be-mengseang 10 Nov 27 23:01 rocket-soft.txt -> rocket.txt
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket.txt
+hard: version 392
+soft: version 392
+stored target: rocket.txt
+
+=== AFTER RENAME, BEFORE REPAIR ===
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-hard.txt
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-old.txt
+19544423 lrwxrwxrwx 1 gic-be-mengseang gic-be-mengseang 10 Nov 27 23:01 rocket-soft.txt -> rocket.txt
+hard: version 392
+stored target: rocket.txt
+soft: cat: rocket-soft.txt: No such file or directory
+
+=== AFTER REPAIR ===
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-hard.txt
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-old.txt
+19544423 lrwxrwxrwx 1 gic-be-mengseang gic-be-mengseang 14 Nov 27 23:05 rocket-soft.txt -> rocket-old.txt
+stored target: rocket-old.txt
+hard: version 392
+soft: version 392
+
+=== AFTER REPAIR ===
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-hard.txt
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-old.txt
+19544423 lrwxrwxrwx 1 gic-be-mengseang gic-be-mengseang 14 Nov 27 23:05 rocket-soft.txt -> rocket-old.txt
+stored target: rocket-old.txt
+hard: version 392
+soft: version 392

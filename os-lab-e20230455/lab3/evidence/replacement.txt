@@ -1,0 +1,9 @@
+
+=== NEW FILE USING THE OLD NAME ===
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-hard.txt
+19544409 -rw-rw-r-- 2 gic-be-mengseang gic-be-mengseang 12 Nov 27 22:47 rocket-old.txt
+19544423 lrwxrwxrwx 1 gic-be-mengseang gic-be-mengseang 10 Nov 27 23:01 rocket-soft.txt -> rocket.txt
+19544425 -rw-rw-r-- 1 gic-be-mengseang gic-be-mengseang 12 Nov 27 23:02 rocket.txt
+rocket.txt: version 449
+hard: version 392
+soft: version 449
