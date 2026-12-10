@@ -27,3 +27,17 @@ A program that passes three runs can still have a race condition. Correct output
 *Plus:* Without joining worker B, main may read `b.result` before worker B finishes. Three successful runs do not guarantee that the result is always correct.
 
 *Challenge:* Both workers read 0 and then write 1. The final value is 1 instead of 2. This is a lost-update race condition; a mutex is needed to protect the shared update.
+
+
+# Checkpoint
+
+I changed the worker step counts to A = 2 and B = 4 while keeping IDs 4 and 7.
+
+- Worker A: 4 × 2 = 8
+- Worker B: 7 × 4 = 28
+
+*Checkpoint output:*
+
+```text
+A result=8 B result=28
+```
