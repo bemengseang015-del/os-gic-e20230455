@@ -1,0 +1,4 @@
+worker 4 finished
+worker 7 finished
+A result=8 B result=28
+main finishing
