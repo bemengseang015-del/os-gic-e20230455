@@ -1,0 +1,19 @@
+OS Lab 5 - Challenge Exercise
+
+Initial shared value = 0
+
+Trace:
+1. Worker A reads 0.
+2. Worker B reads 0.
+3. Worker A writes 1.
+4. Worker B writes 1.
+
+Final value = 1, not 2.
+
+Explanation:
+Both workers read the same initial value before either writes.
+Each worker adds 1 and writes the result.
+Worker B overwrites Worker A's update.
+
+This is a race condition called a lost update.
+A mutex is needed to protect the shared read-modify-write operation.

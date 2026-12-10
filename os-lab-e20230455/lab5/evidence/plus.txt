@@ -1,0 +1,9 @@
+Plus Exercise: Missing Worker B Join
+
+Run 1: A result=12 B result=21
+Run 2: A result=12 B result=21
+Run 3: A result=12 B result=21
+
+All three runs printed the correct result by chance.
+Without pthread_join(tb, NULL), main does not guarantee that worker B finishes before reading b.result.
+Therefore, main may sometimes print an incomplete result.
